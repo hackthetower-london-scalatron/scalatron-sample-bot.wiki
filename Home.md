@@ -16,8 +16,8 @@ Welcome to the wiki for the sample bot. We hope the information here will guide 
 
 Links to pages in this wiki with information you may want to read:
 
-* [Scoring system](./Scoring.md)
-* [Scalatron](./Scalatron.md) collection of links with information on the project
-* [Cats](./Cats_Intro.md) links and documentation
+* [Scoring system](Scoring.md)
+* [Scalatron](Scalatron.md) collection of links with information on the project
+* [Cats](Cats_Intro.md) links and documentation
 
 
