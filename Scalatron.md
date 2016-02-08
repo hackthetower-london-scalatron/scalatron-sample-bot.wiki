@@ -9,3 +9,6 @@ The following is a curated summary of links with information you need to get you
 * [Bot Protocol](https://github.com/hackthetower-london-scalatron/scalatron/blob/master/Scalatron/doc/markdown/Scalatron%20Protocol.md), used to receive data and communicate with the game server
 * [How to Benchmark](http://scalatron.github.io/pages/benchmark.html) your bot
 
+Also:
+
+* [Example bots and other resources](http://scalatron.github.io/pages/elsewhere.html), please note these bots don't use the libraries included in our sample bot as they belong to the *old* Scalatron. But they may give you ideas on implementing bot behaviour.
