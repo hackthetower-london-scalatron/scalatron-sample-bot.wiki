@@ -12,6 +12,12 @@ Welcome to the wiki for the sample bot. We hope the information here will guide 
 * At the scheduled times, the Administrator will pull the code and run the simulation for all users.
 * Keep coding! See [[Scoring system|Scoring]] for information on the final scores for the winners.
 
+## The Bot
+
+The project provides a [sample bot](https://github.com/hackthetower-london-scalatron/scalatron-sample-bot) you can fork and that requires you to implement some logic using provided libraries.
+
+See [[The Bot|The_Bot]] section for more information about the bot.
+
 ## Relevant links
 
 Links to pages in this wiki with information you may want to read:
